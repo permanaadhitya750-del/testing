@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMAKOM Attendance – Admin Panel</title>
+  <link rel="icon" href="logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@0.468.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+  <aside id="side">
+    <div class="brand"><img src="logo.png" alt="">
+      <div><b>SMK Komputer Indonesia</b><small>Administrator</small></div>
+    </div>
+    <span class="lbl">ADMIN PANEL</span>
+    <nav id="menu"></nav>
+    <div class="me"><span class="av sm" id="meAv">AD</span>
+      <div><b id="meName">Administrator</b><small id="meMail">admin@smakom.sch.id</small></div>
+    </div>
+  </aside>
+  <div id="shade"></div>
+  <div id="app">
+    <header class="top">
+      <button class="ib" id="burger" aria-label="Menu"><i data-lucide="menu"></i></button>
+      <div id="crumb"></div>
+      <label class="search gs"><i data-lucide="search"></i><input id="gs"
+          placeholder="Cari siswa lalu tekan Enter"></label>
+      <span id="today"></span>
+      <div class="dd"><button class="ib" data-dd="nt" aria-label="Notifikasi"><i data-lucide="bell"></i><span
+            class="dot" id="dot"></span></button>
+        <div class="menu" id="nt"><b>Notifikasi</b><a href="#izin" id="ntIzin"></a><a href="#laporan">Rekap absensi
+            kemarin sudah siap</a><a href="#pengaturan">Pengaturan jam masuk diperbarui</a></div>
+      </div>
+      <div class="dd"><button class="av" data-dd="us" id="topAv">AD</button>
+        <div class="menu" id="us"><a href="#pengaturan"><i data-lucide="user-cog"></i>Profil &amp; pengaturan</a><a
+            id="reset"><i data-lucide="rotate-ccw"></i>Reset data demo</a><a id="out"><i
+              data-lucide="log-out"></i>Keluar</a></div>
+      </div>
+    </header>
+    <main id="main"></main>
+  </div>
+  <div id="modal"></div>
+  <div id="toasts"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>
